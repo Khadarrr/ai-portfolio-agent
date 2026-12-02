@@ -1,11 +1,8 @@
 # Luma Studio
 
-A Gemini-powered creative chat space with a Three.js scene that reacts to the conversation. Explore the 3D core by dragging, start with a suggested prompt, and copy or listen to replies.
+Luma is a Gemini-powered chat experience for exploring ideas and building things. Its interactive Three.js scene responds while Gemini thinks and streams replies. You can start with a suggested prompt, then copy or listen to responses.
 
-## Run locally
+## Tech stack
 
-1. Install dependencies with `npm install`.
-2. Set `GOOGLE_GENERATIVE_AI_API_KEY` in `.env.local`.
-3. Start the app with `npm run dev`.
+Next.js, React, Three.js (React Three Fiber), Gemini, and the Vercel AI SDK.
 
-**Stack:** Next.js, React Three Fiber, Gemini, Vercel AI SDK.
